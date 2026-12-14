@@ -1,6 +1,6 @@
 # Architecture
 
-Network definitions are public JSON, schema-validated before use. Execution happens in the caller's browser. The peer definition cannot supply a router object or access provider credentials. Inference is selected locally: deterministic site-default demo or user-configured OpenAI-compatible endpoint. Peer resolution derives the site base from the final network URL component, fetches the manifest, exact-matches the network name, resolves the definition, then validates it. Each unapproved origin requires consent; redirect hops are re-consented. Browser CORS is still required. Private context is deny-by-default and explicitly allowlisted.
+Network definitions are public JSON, schema-validated before use. Execution happens in the caller's browser. The peer definition cannot supply a router object or access provider credentials. Inference is selected locally: deterministic site-default demo or user-configured OpenAI-compatible endpoint. Peer resolution derives the site base from the final network URL component, fetches the manifest, exact-matches the network name, resolves the definition, then validates it. Each unapproved origin requires consent. Cross-origin redirects hidden by browser security are rejected fail-closed; callers must use the canonical URL. Browser CORS is still required. Private context is deny-by-default and explicitly allowlisted.
 
 ## MVP boundaries
 
