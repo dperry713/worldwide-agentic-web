@@ -3,7 +3,7 @@
 ## Enforced
 - HTTPS peer transport; HTTP only for loopback development.
 - Reject URL user-info; omit ambient cookies on peer requests.
-- Consent before manifest and definition fetches; manual redirect handling with per-hop consent.
+- Consent before manifest and definition fetches. Redirects are blocked when the browser hides a cross-origin Location (opaque redirect), so callers must use the canonical peer URL.
 - Strict schema, unique agent IDs, valid front agent and delegation references, cycle detection.
 - Bounded depth, invocation count, and wall-clock duration.
 - Private context withheld unless keys are explicitly allowlisted.
