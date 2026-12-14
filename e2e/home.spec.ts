@@ -1,0 +1,1 @@
+import{expect,test}from"@playwright/test";test("renders workspace and sample network",async({page})=>{await page.goto("/");await expect(page.getByRole("heading",{name:/Agents that work across the web/i})).toBeVisible();await expect(page.getByText("starter-network",{exact:true}).first()).toBeVisible();await expect(page.getByRole("button",{name:/Run network/i})).toBeVisible()});

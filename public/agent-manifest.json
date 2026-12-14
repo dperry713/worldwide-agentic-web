@@ -1,0 +1,1 @@
+{"networks":[{"name":"starter-network","front_man":"navigator","hocon":"networks/starter-network.json","description":"Starter demonstration network"}]}

@@ -1,0 +1,1 @@
+{"version":"0.3","peers":[],"policy":{"default":"require-user-consent","transport":"https","private_context":"deny-by-default"}}
